@@ -4,6 +4,7 @@ import { FFmpeg } from '@ffmpeg/ffmpeg'
 import { fetchFile } from '@ffmpeg/util'
 import coreURL from '@ffmpeg/core?url'
 import wasmURL from '@ffmpeg/core/wasm?url'
+import { Analytics } from '@vercel/analytics/react';
 import {
   AudioLines,
   Check,
@@ -1301,13 +1302,19 @@ setWordsText(
 </aside>
 </div>
 
+
 <footer className="footer">
   <span>YueBeat AI · Words Meet Rhythm</span>
   <span>Browser-rendered MP4 export · YueBeat AI</span>
 </footer>
+
 </div>
+
+<Analytics />
+
 </section>
 </main>
 )
 }
+
 
